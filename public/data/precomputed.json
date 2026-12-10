@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T20:12:01.533Z",
+  "generatedAt": "2026-12-10T13:26:21.789Z",
   "sections": {
     "iconic": [
       {
-        "domain": "360000000",
+        "domain": "911000000",
         "type": "Iconic",
-        "reason": "360 — a full circle in degrees, shorthand for a full turnaround or complete view.",
+        "reason": "911 — the US emergency number, impossible not to read as urgent.",
         "status": "available"
       },
       {
@@ -15,9 +15,9 @@
         "status": "available"
       },
       {
-        "domain": "911000000",
+        "domain": "360000000",
         "type": "Iconic",
-        "reason": "911 — the US emergency number, impossible not to read as urgent.",
+        "reason": "360 — a full circle in degrees, shorthand for a full turnaround or complete view.",
         "status": "available"
       },
       {
@@ -35,204 +35,204 @@
     ],
     "round": [
       {
-        "domain": "4820000",
+        "domain": "53680000",
         "type": "Round",
         "reason": "Ends in 4 zeros — reads like a clean, round milestone number. Easy to say, easy to remember, \"big number\" branding.",
         "status": "available"
       },
       {
-        "domain": "1886000",
+        "domain": "36915000",
         "type": "Round",
         "reason": "Ends in 3 zeros — reads like a clean, round milestone number. Easy to say, easy to remember, \"big number\" branding.",
         "status": "available"
       },
       {
-        "domain": "69488000",
-        "type": "Round",
-        "reason": "Ends in 3 zeros — reads like a clean, round milestone number. Easy to say, easy to remember, \"big number\" branding.",
-        "status": "available"
-      },
-      {
-        "domain": "433000000",
-        "type": "Round",
-        "reason": "Ends in 6 zeros — reads like a clean, round milestone number. Easy to say, easy to remember, \"big number\" branding.",
-        "status": "available"
-      },
-      {
-        "domain": "31660000",
+        "domain": "3880000",
         "type": "Round",
         "reason": "Ends in 4 zeros — reads like a clean, round milestone number. Easy to say, easy to remember, \"big number\" branding.",
+        "status": "available"
+      },
+      {
+        "domain": "215100000",
+        "type": "Round",
+        "reason": "Ends in 5 zeros — reads like a clean, round milestone number. Easy to say, easy to remember, \"big number\" branding.",
+        "status": "available"
+      },
+      {
+        "domain": "38922000",
+        "type": "Round",
+        "reason": "Ends in 3 zeros — reads like a clean, round milestone number. Easy to say, easy to remember, \"big number\" branding.",
         "status": "available"
       }
     ],
     "palindrome": [
       {
-        "domain": "0224220",
+        "domain": "772494277",
         "type": "Palindrome",
         "status": "available"
       },
       {
-        "domain": "7521257",
+        "domain": "2241422",
         "type": "Palindrome",
         "status": "available"
       },
       {
-        "domain": "82199128",
+        "domain": "870111078",
         "type": "Palindrome",
         "status": "available"
       },
       {
-        "domain": "86477468",
+        "domain": "023565320",
         "type": "Palindrome",
         "status": "available"
       },
       {
-        "domain": "17211271",
+        "domain": "138363831",
         "type": "Palindrome",
         "status": "available"
       }
     ],
     "date": [
       {
-        "domain": "15072042",
+        "domain": "21092090",
         "type": "Date",
-        "reason": "Reads as 15/07/2042 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
+        "reason": "Reads as 21/09/2090 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
         "status": "available"
       },
       {
-        "domain": "30042045",
+        "domain": "10072000",
         "type": "Date",
-        "reason": "Reads as 30/04/2045 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
+        "reason": "Reads as 10/07/2000 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
         "status": "available"
       },
       {
-        "domain": "12111978",
+        "domain": "17022098",
         "type": "Date",
-        "reason": "Reads as 12/11/1978 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
+        "reason": "Reads as 17/02/2098 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
         "status": "available"
       },
       {
-        "domain": "03032036",
+        "domain": "19032050",
         "type": "Date",
-        "reason": "Reads as 03/03/2036 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
+        "reason": "Reads as 19/03/2050 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
         "status": "available"
       },
       {
-        "domain": "16112030",
+        "domain": "10022080",
         "type": "Date",
-        "reason": "Reads as 16/11/2030 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
+        "reason": "Reads as 10/02/2080 — a real calendar date, great for birthdays, anniversaries or founding-date branding.",
         "status": "available"
       }
     ],
     "angel": [
       {
-        "domain": "333222777",
+        "domain": "333999111",
         "type": "Angel",
-        "reason": "Built from angel numbers 333 (growth & expansion) + 222 (balance & harmony) + 777 (luck & spiritual awakening) — recognized numerology sequences. Popular in spiritual/wellness branding.",
+        "reason": "Built from angel numbers 333 (growth & expansion) + 999 (completion & closure) + 111 (new beginnings) — recognized numerology sequences. Popular in spiritual/wellness branding.",
         "status": "available"
       },
       {
-        "domain": "333444888",
+        "domain": "333444222",
         "type": "Angel",
-        "reason": "Built from angel numbers 333 (growth & expansion) + 444 (protection & stability) + 888 (abundance & prosperity) — recognized numerology sequences. Popular in spiritual/wellness branding.",
+        "reason": "Built from angel numbers 333 (growth & expansion) + 444 (protection & stability) + 222 (balance & harmony) — recognized numerology sequences. Popular in spiritual/wellness branding.",
         "status": "available"
       },
       {
-        "domain": "555444666",
+        "domain": "777111444",
         "type": "Angel",
-        "reason": "Built from angel numbers 555 (change on the way) + 444 (protection & stability) + 666 (realignment & focus) — recognized numerology sequences. Popular in spiritual/wellness branding.",
+        "reason": "Built from angel numbers 777 (luck & spiritual awakening) + 111 (new beginnings) + 444 (protection & stability) — recognized numerology sequences. Popular in spiritual/wellness branding.",
         "status": "available"
       },
       {
-        "domain": "333999555",
+        "domain": "888333222",
         "type": "Angel",
-        "reason": "Built from angel numbers 333 (growth & expansion) + 999 (completion & closure) + 555 (change on the way) — recognized numerology sequences. Popular in spiritual/wellness branding.",
+        "reason": "Built from angel numbers 888 (abundance & prosperity) + 333 (growth & expansion) + 222 (balance & harmony) — recognized numerology sequences. Popular in spiritual/wellness branding.",
         "status": "available"
       },
       {
-        "domain": "111444333",
+        "domain": "555333666",
         "type": "Angel",
-        "reason": "Built from angel numbers 111 (new beginnings) + 444 (protection & stability) + 333 (growth & expansion) — recognized numerology sequences. Popular in spiritual/wellness branding.",
+        "reason": "Built from angel numbers 555 (change on the way) + 333 (growth & expansion) + 666 (realignment & focus) — recognized numerology sequences. Popular in spiritual/wellness branding.",
         "status": "available"
       }
     ],
     "binary": [
+      {
+        "domain": "010100011",
+        "type": "Binary",
+        "status": "available"
+      },
+      {
+        "domain": "101101100",
+        "type": "Binary",
+        "status": "available"
+      },
+      {
+        "domain": "010001010",
+        "type": "Binary",
+        "status": "available"
+      },
       {
         "domain": "011110100",
         "type": "Binary",
         "status": "available"
       },
       {
-        "domain": "111000100",
-        "type": "Binary",
-        "status": "available"
-      },
-      {
-        "domain": "111000011",
-        "type": "Binary",
-        "status": "available"
-      },
-      {
-        "domain": "001011101",
-        "type": "Binary",
-        "status": "available"
-      },
-      {
-        "domain": "011000101",
+        "domain": "110001010",
         "type": "Binary",
         "status": "available"
       }
     ],
     "sequential": [
       {
-        "domain": "28272625",
-        "type": "Sequential",
-        "status": "available"
-      },
-      {
-        "domain": "81807978",
-        "type": "Sequential",
-        "status": "available"
-      },
-      {
         "domain": "40393837",
         "type": "Sequential",
         "status": "available"
       },
       {
-        "domain": "80797877",
+        "domain": "36353433",
         "type": "Sequential",
         "status": "available"
       },
       {
-        "domain": "97969594",
+        "domain": "99100101",
+        "type": "Sequential",
+        "status": "available"
+      },
+      {
+        "domain": "313029",
+        "type": "Sequential",
+        "status": "available"
+      },
+      {
+        "domain": "74757677",
         "type": "Sequential",
         "status": "available"
       }
     ],
     "triples": [
       {
-        "domain": "111119999",
+        "domain": "888883333",
         "type": "Triples",
         "status": "available"
       },
       {
-        "domain": "555553333",
+        "domain": "888884444",
         "type": "Triples",
         "status": "available"
       },
       {
-        "domain": "333336666",
+        "domain": "666663333",
         "type": "Triples",
         "status": "available"
       },
       {
-        "domain": "777771111",
+        "domain": "444446666",
         "type": "Triples",
         "status": "available"
       },
       {
-        "domain": "666661111",
+        "domain": "333331111",
         "type": "Triples",
         "status": "available"
       }
